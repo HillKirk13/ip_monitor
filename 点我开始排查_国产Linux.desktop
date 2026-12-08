@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=点我开始排查 (国产Linux)
+Comment=终端异常外联与木马快速排查工具
+Exec=bash -c "d=\$(dirname \"\$1\"); exec bash \"\$d/ip_monitor.sh\" --launcher" _ %k
+Icon=utilities-terminal
+Terminal=true
+Categories=System;Utility;

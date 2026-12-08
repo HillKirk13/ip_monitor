@@ -1,0 +1,5 @@
+排查报告_*.txt
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
